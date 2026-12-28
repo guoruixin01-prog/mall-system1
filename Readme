@@ -1,0 +1,4 @@
+#mall-system1-优惠券系统
+
+优惠规则：if(total>100) total=total*0.8;
+version:v0.1.0
